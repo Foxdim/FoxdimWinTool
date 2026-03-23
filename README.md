@@ -116,4 +116,4 @@ Projeyi daha sürdürülebilir hale getirmek için aşağıdaki iyileştirmeler 
 
 ## Lisans
 
-Bu depo için henüz açık bir lisans bilgisi görünmüyor. Yayınlamadan önce uygun bir lisans dosyası eklenmesi önerilir.
+MIT lisanslıdır. İstediğiniz gibi kullanabilirsiniz.
